@@ -1,0 +1,16 @@
+namespace HM5
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            string firtsName = "Stev ";
+            string secondname = "Footjobs";
+            Console.WriteLine($"{firtsName} {secondname}");
+            string buffer = firtsName;
+            firtsName = secondname;
+            secondname = buffer;
+            Console.WriteLine($"{firtsName} {secondname}");
+        }
+    }
+}
